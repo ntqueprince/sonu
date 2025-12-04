@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎂 Age Calculator</h1>
+        <p class="subtitle">Calculate your exact age in years, months, and days</p>
+
+        <div class="input-group">
+            <label for="dob">Enter Your Date of Birth</label>
+            <input type="date" id="dob" aria-label="Date of Birth">
+        </div>
+
+        <div class="button-group">
+            <button class="btn-calculate" onclick="calculateAge()">Calculate Age</button>
+            <button class="btn-reset" onclick="resetCalculator()">Reset</button>
+        </div>
+
+        <div class="error-message" id="errorMessage"></div>
+
+        <div class="result-container" id="resultContainer">
+            <div class="age-display">
+                <h2>Your Age</h2>
+                <div class="age-value" id="ageValue"></div>
+            </div>
+
+            <div class="details-grid">
+                <div class="detail-card">
+                    <div class="detail-label">Total Days Lived</div>
+                    <div class="detail-value" id="totalDays"></div>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-label">Total Months</div>
+                    <div class="detail-value" id="totalMonths"></div>
+                </div>
+            </div>
+
+            <div class="birthday-card">
+                <h3>🎉 Next Birthday</h3>
+                <div class="birthday-date" id="nextBirthday"></div>
+                <div class="days-left" id="daysLeft"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
